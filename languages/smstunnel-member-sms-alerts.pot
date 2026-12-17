@@ -1,0 +1,365 @@
+# Copyright (C) 2026 SMSTunnel.io
+# This file is distributed under the GPL v2 or later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-13T20:59:12+00:00\n"
+"Project-Id-Version: SMSTunnel Member SMS Alerts 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/smstunnel-member-sms-alerts\n"
+"X-Domain: smstunnel-member-sms-alerts\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: smstunnel-member-sms-alerts.php:3
+#: smstunnel-member-sms-alerts.php:1125
+msgid "SMSTunnel Member SMS Alerts"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: smstunnel-member-sms-alerts.php:4
+msgid "https://smstunnel.io/wordpress/"
+msgstr ""
+
+#. Description of the plugin
+#: smstunnel-member-sms-alerts.php:5
+msgid "Text WP-Members members when they register, when their account is approved or deactivated, or when a membership is set, and yourself when someone registers, through your own phone via SMSTunnel. Optional end-to-end encryption."
+msgstr ""
+
+#. Author of the plugin
+#: smstunnel-member-sms-alerts.php:7
+msgid "SMSTunnel.io"
+msgstr ""
+
+#. Author URI of the plugin
+#: smstunnel-member-sms-alerts.php:8
+msgid "https://smstunnel.io"
+msgstr ""
+
+#: smstunnel-member-sms-alerts.php:145
+msgid "Hi {first_name}, thanks for registering at {site_name}."
+msgstr ""
+
+#: smstunnel-member-sms-alerts.php:147
+msgid "Hi {first_name}, thanks for registering at {site_name}. Your account is waiting for approval."
+msgstr ""
+
+#: smstunnel-member-sms-alerts.php:149
+msgid "Hi {first_name}, your {site_name} account is approved. Log in: {login_url}"
+msgstr ""
+
+#: smstunnel-member-sms-alerts.php:151
+msgid "Hi {first_name}, your {site_name} account has been deactivated."
+msgstr ""
+
+#: smstunnel-member-sms-alerts.php:153
+msgid "Hi {first_name}, your {membership} membership at {site_name} is active. {valid_until}"
+msgstr ""
+
+#: smstunnel-member-sms-alerts.php:156
+msgid "New member on {site_name}: {display_name} ({email})."
+msgstr ""
+
+#: smstunnel-member-sms-alerts.php:158
+msgid "{display_name} ({email}) registered on {site_name} and is waiting for your approval: {review_url}"
+msgstr ""
+
+#: smstunnel-member-sms-alerts.php:203
+msgid "The field key can only have letters, digits, \"_\" and \"-\". The previous field is kept."
+msgstr ""
+
+#. translators: %d: how many numbers are kept
+#: smstunnel-member-sms-alerts.php:212
+#, php-format
+msgid "Up to %d numbers are kept; the others were left out."
+msgstr ""
+
+#. translators: %s: a number as typed
+#: smstunnel-member-sms-alerts.php:218
+#, php-format
+msgid "%s cannot be texted. Write it with the country code, for example +40712345678. It gets no texts until it is corrected."
+msgstr ""
+
+#: smstunnel-member-sms-alerts.php:304
+msgid "<strong>SMSTunnel Member SMS Alerts</strong> requires the <strong>SMSTunnel</strong> plugin to be installed and active."
+msgstr ""
+
+#: smstunnel-member-sms-alerts.php:312
+msgid "<strong>SMSTunnel Member SMS Alerts</strong> requires the <strong>WP-Members</strong> plugin (3.5 or later) to be installed and active. Texts are paused until it is."
+msgstr ""
+
+#: smstunnel-member-sms-alerts.php:330
+msgid "Get it on Google Play"
+msgstr ""
+
+#: smstunnel-member-sms-alerts.php:341
+msgid "You also need the SMSTunnel app on your phone."
+msgstr ""
+
+#. translators: %s: a date
+#: smstunnel-member-sms-alerts.php:880
+#, php-format
+msgid "Valid until %s."
+msgstr ""
+
+#: smstunnel-member-sms-alerts.php:967
+#: smstunnel-member-sms-alerts.php:1092
+msgid "You do not have permission to access this page."
+msgstr ""
+
+#: smstunnel-member-sms-alerts.php:977
+#: smstunnel-member-sms-alerts.php:1100
+msgid "Registered"
+msgstr ""
+
+#: smstunnel-member-sms-alerts.php:978
+#: smstunnel-member-sms-alerts.php:1101
+msgid "Waiting for approval"
+msgstr ""
+
+#: smstunnel-member-sms-alerts.php:979
+#: smstunnel-member-sms-alerts.php:1102
+msgid "Account approved"
+msgstr ""
+
+#: smstunnel-member-sms-alerts.php:980
+#: smstunnel-member-sms-alerts.php:1103
+msgid "Deactivated"
+msgstr ""
+
+#: smstunnel-member-sms-alerts.php:981
+#: smstunnel-member-sms-alerts.php:1104
+msgid "Membership set"
+msgstr ""
+
+#: smstunnel-member-sms-alerts.php:982
+#: smstunnel-member-sms-alerts.php:1114
+msgid "New member"
+msgstr ""
+
+#: smstunnel-member-sms-alerts.php:983
+#: smstunnel-member-sms-alerts.php:1115
+msgid "Needs your approval"
+msgstr ""
+
+#: smstunnel-member-sms-alerts.php:984
+msgid "Several members at once"
+msgstr ""
+
+#: smstunnel-member-sms-alerts.php:993
+msgid "Sent to SMSTunnel"
+msgstr ""
+
+#. translators: %s: the reason SMSTunnel gave
+#: smstunnel-member-sms-alerts.php:996
+#, php-format
+msgid "Not sent: %s"
+msgstr ""
+
+#: smstunnel-member-sms-alerts.php:996
+msgid "Not sent: SMSTunnel did not accept it."
+msgstr ""
+
+#. translators: %s: user meta key of the phone field
+#: smstunnel-member-sms-alerts.php:999
+#, php-format
+msgid "Not sent: no number in the member's \"%s\" field."
+msgstr ""
+
+#: smstunnel-member-sms-alerts.php:1001
+msgid "Not sent: the number has no country code (it must start with + or 00)."
+msgstr ""
+
+#: smstunnel-member-sms-alerts.php:1003
+msgid "Not sent: not a number that can be texted (not valid, or premium-rate)."
+msgstr ""
+
+#: smstunnel-member-sms-alerts.php:1005
+msgid "Not sent: the SMSTunnel plugin is not active."
+msgstr ""
+
+#: smstunnel-member-sms-alerts.php:1007
+msgid "Not sent: SMSTunnel is not linked to your phone yet."
+msgstr ""
+
+#: smstunnel-member-sms-alerts.php:1009
+msgid "Not sent: the account was not active (it was waiting for approval, or already deactivated)."
+msgstr ""
+
+#: smstunnel-member-sms-alerts.php:1011
+msgid "Not sent: the account changed again before the request ended."
+msgstr ""
+
+#. translators: 1: number of members changed, 2: the most that get texts
+#: smstunnel-member-sms-alerts.php:1014
+#, php-format
+msgid "Not sent: %1$s members changed in one go (several users selected on the Users screen, or an import); texts go only when at most %2$d change at once."
+msgstr ""
+
+#: smstunnel-member-sms-alerts.php:1016
+msgid "Not sent: this number got a text for another member in the last 24 hours."
+msgstr ""
+
+#. translators: %d: members texted per hour
+#: smstunnel-member-sms-alerts.php:1019
+#, php-format
+msgid "Not sent: %d members were already texted after registrations in the last hour."
+msgstr ""
+
+#: smstunnel-member-sms-alerts.php:1021
+msgid "Not sent: none of your numbers can be texted."
+msgstr ""
+
+#: smstunnel-member-sms-alerts.php:1023
+msgid "Not sent: the message is empty."
+msgstr ""
+
+#: smstunnel-member-sms-alerts.php:1033
+#: smstunnel-member-sms-alerts.php:1034
+msgid "SMS for WP-Members"
+msgstr ""
+
+#: smstunnel-member-sms-alerts.php:1049
+msgid "Phone"
+msgstr ""
+
+#: smstunnel-member-sms-alerts.php:1079
+msgid "Not used now: WP-Members' \"Moderate registration\" setting is on, so new accounts wait for approval and the text below this one is used."
+msgstr ""
+
+#: smstunnel-member-sms-alerts.php:1082
+msgid "Not used now: WP-Members' \"Moderate registration\" setting is off."
+msgstr ""
+
+#: smstunnel-member-sms-alerts.php:1085
+msgid "Not used now: WP-Members' \"Enable memberships\" setting is off."
+msgstr ""
+
+#: smstunnel-member-sms-alerts.php:1107
+#: smstunnel-member-sms-alerts.php:1118
+msgid "When someone registers on the WP-Members registration form and can use the account at once."
+msgstr ""
+
+#: smstunnel-member-sms-alerts.php:1108
+msgid "When someone registers on the WP-Members registration form and the account waits for your approval."
+msgstr ""
+
+#: smstunnel-member-sms-alerts.php:1109
+msgid "When you activate the account, or activate it again after it was deactivated."
+msgstr ""
+
+#: smstunnel-member-sms-alerts.php:1110
+msgid "When you deactivate an account that was active."
+msgstr ""
+
+#: smstunnel-member-sms-alerts.php:1111
+msgid "When a membership is given to the member or renewed (not at registration)."
+msgstr ""
+
+#: smstunnel-member-sms-alerts.php:1119
+msgid "When someone registers on the WP-Members registration form and waits for your approval."
+msgstr ""
+
+#: smstunnel-member-sms-alerts.php:1136
+msgid "SMSTunnel is not linked to your phone yet, so no text is sent."
+msgstr ""
+
+#: smstunnel-member-sms-alerts.php:1137
+msgid "Link your phone"
+msgstr ""
+
+#: smstunnel-member-sms-alerts.php:1141
+msgid "This add-on works with the WP-Members plugin. Each text goes to one member, about their own account, or to your own numbers. Each one is off until you turn it on."
+msgstr ""
+
+#: smstunnel-member-sms-alerts.php:1146
+msgid "Member's number"
+msgstr ""
+
+#: smstunnel-member-sms-alerts.php:1149
+msgid "Phone field"
+msgstr ""
+
+#: smstunnel-member-sms-alerts.php:1155
+msgid "Another field key:"
+msgstr ""
+
+#: smstunnel-member-sms-alerts.php:1157
+msgid "Another field key"
+msgstr ""
+
+#: smstunnel-member-sms-alerts.php:1158
+msgid "The WP-Members field (its meta key) where members type their mobile number. Only numbers written with the country code, starting with + or 00 (for example +40712345678), get a text; ask for that format in the field's label. Members without a number that can be texted are skipped and listed below."
+msgstr ""
+
+#: smstunnel-member-sms-alerts.php:1163
+msgid "Texts to the member"
+msgstr ""
+
+#: smstunnel-member-sms-alerts.php:1164
+#: smstunnel-member-sms-alerts.php:1187
+msgid "Placeholders:"
+msgstr ""
+
+#: smstunnel-member-sms-alerts.php:1186
+msgid "Texts to you"
+msgstr ""
+
+#: smstunnel-member-sms-alerts.php:1193
+msgid "Your numbers"
+msgstr ""
+
+#: smstunnel-member-sms-alerts.php:1196
+msgid "Up to 3 numbers, one per line, with the country code."
+msgstr ""
+
+#: smstunnel-member-sms-alerts.php:1218
+msgid "Last texts"
+msgstr ""
+
+#. translators: %d: number of entries kept
+#: smstunnel-member-sms-alerts.php:1221
+#, php-format
+msgid "The last %d texts this add-on handled, sent or not. The words of the texts are not kept."
+msgstr ""
+
+#: smstunnel-member-sms-alerts.php:1224
+msgid "None yet."
+msgstr ""
+
+#: smstunnel-member-sms-alerts.php:1229
+msgid "When"
+msgstr ""
+
+#: smstunnel-member-sms-alerts.php:1230
+msgid "Text"
+msgstr ""
+
+#: smstunnel-member-sms-alerts.php:1231
+#: smstunnel-member-sms-alerts.php:1249
+msgid "Member"
+msgstr ""
+
+#: smstunnel-member-sms-alerts.php:1232
+msgid "To"
+msgstr ""
+
+#: smstunnel-member-sms-alerts.php:1233
+msgid "Result"
+msgstr ""
+
+#: smstunnel-member-sms-alerts.php:1245
+msgid "(deleted)"
+msgstr ""
+
+#: smstunnel-member-sms-alerts.php:1249
+msgid "You"
+msgstr ""
+
+#: smstunnel-member-sms-alerts.php:1268
+msgid "Clear the list"
+msgstr ""
